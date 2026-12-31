@@ -1,0 +1,63 @@
+# Ignore IntelliJ / Eclipse / VSCode settings
+/.idea/
+/.vscode/
+/*.iml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+### Backend (Spring Boot) ###
+backend/target/
+backend/.mvn/
+backend/.gradle/
+backend/*.log
+backend/*.jar
+backend/*.war
+backend/*.class
+
+# Keep Gradle wrapper scripts and JAR in version control.
+
+# Ignore build artifacts
+backend/build/
+
+# Firebase Admin service account
+backend/src/main/resources/firebase/privatekey.json
+
+# Environment files (keep .env.example)
+.env
+**/.env
+!**/.env.example
+backend/.env
+frontend/.env
+
+### Frontend (React) ###
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+### Logs ###
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Dependencies ###
+**/node_modules/
+**/.pnp
+**/.pnp.js
+
+### Misc ###
+*.swp
+*.swo
+*.swn
+
+*.pem
+*.key
+*.p12
+*adminsdk*.json
+privatekey*.json
+.env.*
+!.env.example
+*.sqlite*
