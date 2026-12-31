@@ -1,0 +1,124 @@
+CheckWise/
+├── backend/
+│   ├── gradle/
+│   │   └── wrapper/
+│   │       ├── gradle-wrapper.jar
+│   │       └── gradle-wrapper.properties
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/
+│   │   │   │   └── com/
+│   │   │   │       └── example/
+│   │   │   │           └── CheckWise/
+│   │   │   │               ├── config/
+│   │   │   │               │   ├── AppConfig.java
+│   │   │   │               │   ├── CorsConfig.java
+│   │   │   │               │   ├── FirebaseConfig.java
+│   │   │   │               │   ├── SecurityConfig.java
+│   │   │   │               │   └── WebConfig.java
+│   │   │   │               ├── controller/
+│   │   │   │               │   ├── AnalysisController.java
+│   │   │   │               │   ├── ChessComController.java
+│   │   │   │               │   ├── FirebaseAuthController.java
+│   │   │   │               │   ├── GeminiTestController.java
+│   │   │   │               │   └── HomeController.java
+│   │   │   │               ├── dto/
+│   │   │   │               │   ├── ChessComUserDTO.java
+│   │   │   │               │   └── PGNGameDTO.java
+│   │   │   │               ├── entity/
+│   │   │   │               │   ├── Analysis.java
+│   │   │   │               │   ├── MoveEvaluation.java
+│   │   │   │               │   └── PGNGame.java
+│   │   │   │               ├── filter/
+│   │   │   │               │   └── FirebaseAuthFilter.java
+│   │   │   │               ├── Gemini/
+│   │   │   │               │   └── GeminiAIService.java
+│   │   │   │               ├── service/
+│   │   │   │               │   ├── ChessComService.java
+│   │   │   │               │   └── GameAnalyserService.java
+│   │   │   │               ├── Stockfish/
+│   │   │   │               │   ├── Stockfish.java
+│   │   │   │               │   └── StockfishPool.java
+│   │   │   │               ├── utils/
+│   │   │   │               │   ├── ChessSimulator.java
+│   │   │   │               │   ├── PGNParser.java
+│   │   │   │               │   └── PGNParserV2.java
+│   │   │   │               └── CheckWiseApplication.java
+│   │   │   └── resources/
+│   │   │       ├── firebase/
+│   │   │       │   └── .gitkeep
+│   │   │       └── application.properties
+│   │   └── test/
+│   │       └── java/
+│   │           └── com/
+│   │               └── example/
+│   │                   └── CheckWise/
+│   │                       └── CheckWiseApplicationTests.java
+│   ├── .env.example
+│   ├── .gitattributes
+│   ├── .gitignore
+│   ├── build.gradle
+│   ├── gradlew
+│   ├── gradlew.bat
+│   └── settings.gradle
+├── frontend/
+│   ├── public/
+│   │   ├── images/
+│   │   │   ├── chess.png
+│   │   │   └── knight.jpg
+│   │   ├── favicon.ico
+│   │   ├── index.html
+│   │   ├── logo192.png
+│   │   ├── logo512.png
+│   │   ├── manifest.json
+│   │   └── robots.txt
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Chessboard.js
+│   │   │   ├── GameThumbnail.js
+│   │   │   ├── Header.js
+│   │   │   ├── ProtectedLayout.js
+│   │   │   └── Sidebar.js
+│   │   ├── constants/
+│   │   │   └── ApiEndpoints.js
+│   │   ├── pages/
+│   │   │   ├── AnalysisBoard.js
+│   │   │   ├── Dashboard.js
+│   │   │   ├── LandingPage.js
+│   │   │   ├── Login.js
+│   │   │   ├── MyGames.js
+│   │   │   ├── Register.js
+│   │   │   ├── Settings.js
+│   │   │   └── Training.js
+│   │   ├── resources/
+│   │   │   └── fonts/
+│   │   │       ├── font.css
+│   │   │       └── FontsFree-Net-cobbler-sans-medium.ttf
+│   │   ├── services/
+│   │   │   ├── AuthService.js
+│   │   │   ├── CRUDService.js
+│   │   │   ├── Firebase.js
+│   │   │   └── HttpService.js
+│   │   ├── utils/
+│   │   │   └── StatisticsCalculator.js
+│   │   ├── App.css
+│   │   ├── App.js
+│   │   ├── App.test.js
+│   │   ├── index.css
+│   │   ├── index.js
+│   │   ├── logo.svg
+│   │   ├── reportWebVitals.js
+│   │   └── setupTests.js
+│   ├── .env.example
+│   ├── package.json
+│   ├── README.md
+│   └── tailwind.config.js
+├── scripts/
+│   └── check-config.ps1
+├── .gitattributes
+├── .gitignore
+├── project-structure.txt
+├── README.md
+└── start.cmd
+
+Local .env files are included but omitted from this listing.

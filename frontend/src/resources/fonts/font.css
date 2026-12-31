@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Cobbler Sans';
+    src: url('./FontsFree-Net-cobbler-sans-medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+  /* Apply the font globally */
+  body {
+    font-family: 'Cobbler Sans', sans-serif;
+  }
+  
